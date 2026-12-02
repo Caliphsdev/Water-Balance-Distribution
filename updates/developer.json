@@ -1,10 +1,10 @@
 {
-  "version": "1.0.44-dev.5",
+  "version": "1.0.44-dev.6",
   "channel": "developer",
-  "download_url": "https://github.com/Caliphsdev/Water-Balance-Distribution/releases/download/v1.0.44-dev.5/WaterBalanceDashboard-Setup.exe",
-  "file_hash": "21c59ea585a2527893f7505a0d2bf3fdb5049b3af0346a56e7fcdd81f4f94764",
-  "file_size": 88375904,
+  "download_url": "https://github.com/Caliphsdev/Water-Balance-Distribution/releases/download/v1.0.44-dev.6/WaterBalanceDashboard-Setup.exe",
+  "file_hash": "2d7d62add4fafdc098768b0e7fed3e8742277c3c427beea4a7116f0e16030742",
+  "file_size": 88666280,
   "is_mandatory": false,
-  "release_notes": "Developer build 1.0.44-dev.5 for internal testing.",
-  "built_at": "2026-12-02T08:43:58Z"
+  "release_notes": "Update 1.0.44-dev.6 - Licence Management and the Flow Diagram in Online, sign-ins you can manage, and a What's new window.\n\n## New\n- **Licence Management in Online** - Six pages for your water use licences: an overview, water taken against each limit, water quality, the licence conditions, deadlines and reports, and the licence register. [Show me](page:licence_overview)\n- **Flow Diagram in Online** - The same Flow Diagram as Offline, with its values from Online. Admins can edit it and publish a new version for everyone. [Show me](page:flow_diagram)\n- **Where you are signed in** - Account lists the computers signed in to your Online account, and you can sign any of them out. [Show me](page:account)\n- **Download your full history** - Admins can prepare and download all of the mine's Online data from Online Settings. [Show me](page:online_settings)\n- **Crash reports, only if you agree** - If the app closes unexpectedly it can send a short report so we can fix the problem. It asks once; you can change your answer in About. [Show me](page:about)\n- **What's new after each update** - This window. It opens once after an update and is always in About.\n\n## Improved\n- **Opens where you left off** - The app starts in Offline or Online, whichever you used last.\n- **A week's notice before your sign-in ends** - Online sign-ins last 90 days. A reminder appears a week before, with a button to sign in again.\n- **A reminder before Online access ends** - Admins are reminded 30 days before to download the mine's history.\n\n## Fixed\n- **Signed-out screen** - The sign-in card no longer cuts off its heading and buttons on small screens.",
+  "built_at": "2026-12-02T23:24:05Z"
 }
