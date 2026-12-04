@@ -1,10 +1,10 @@
 {
-  "version": "1.0.44-dev.9",
+  "version": "1.0.44-dev.10",
   "channel": "developer",
-  "download_url": "https://github.com/Caliphsdev/Water-Balance-Distribution/releases/download/v1.0.44-dev.9/WaterBalanceDashboard-Setup.exe",
-  "file_hash": "1aded8ccba657cb79236b5f2d4d6dce8b681744f84df39fb40d94ecffb53ad8f",
-  "file_size": 89051064,
+  "download_url": "https://github.com/Caliphsdev/Water-Balance-Distribution/releases/download/v1.0.44-dev.10/WaterBalanceDashboard-Setup.exe",
+  "file_hash": "5e83994aeb6596b670297b433cc6859f148f0e1105aa0f3fdac71360ad914add",
+  "file_size": 86770216,
   "is_mandatory": false,
-  "release_notes": "Developer build 1.0.44-dev.9 for internal testing.",
-  "built_at": "2026-12-04T09:26:06Z"
+  "release_notes": "Developer build 1.0.44-dev.10 for internal testing.",
+  "built_at": "2026-12-04T11:42:54Z"
 }
